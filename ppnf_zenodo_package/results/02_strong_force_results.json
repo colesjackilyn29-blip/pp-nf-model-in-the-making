@@ -1,0 +1,7 @@
+{
+  "minimum_A": 61,
+  "E_A_at_minimum_MeV": 6.969699559081694,
+  "E_A_Fe56_MeV": 8.579331344940881,
+  "E_A_Ni62_MeV": 8.493596553494182,
+  "interpretation": "PP does not repel PP; only PP\u2013NF repulsion. Merger reduces exposed surface by N^{-1/3}. Surface + Coulomb + symmetry balance peaks near iron."
+}

@@ -36,3 +36,7 @@ The record metadata supplied in this conversation lists these 23 files. Download
 ## Other supplied materials
 
 The conversation also includes materials that are not in the Zenodo file list, including a webpage text export, a Typst report source (`main.typ`), a copied notebook, additional simulation scripts, and a PDF attachment named `layout-rhythm.pdf`. Those are not fetched by the Zenodo downloader. They need to be supplied as actual downloadable attachments or added separately; pasted PDF-renderer text is not a valid substitute for the original PDF bytes.
+
+## Version 1.1.0 verification package
+
+The supplied `ppnf_zenodo_package(3).zip` archive is included under [`ppnf_zenodo_package/`](ppnf_zenodo_package/). It contains the three verification scripts, numerical JSON outputs, diagnostic plots, and the Newtonian-closure white paper. The repository-root `.zenodo.json` and `CITATION.cff` record the v1.1.0 metadata. A version-specific DOI is omitted pending a Zenodo deposit.

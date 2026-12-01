@@ -1,0 +1,11 @@
+{
+  "w_sat_Pa": 2.5e+33,
+  "w_sat_MeV_fm3": 15.603772822499431,
+  "inertia_ratio_gamma": 1.133994094021072,
+  "swing_amplitude": 0.11816119213278886,
+  "P_PP_Fe56_Pa": 9.564655913861944e+33,
+  "runtime_ms": 11248.672729999995,
+  "final_clusters": 20,
+  "largest_n": 309,
+  "final_surface_ratio": 0.2178999728130344
+}

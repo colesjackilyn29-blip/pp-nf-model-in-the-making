@@ -1,0 +1,18 @@
+{
+  "status": "QCD isospin fully replaced by geometric derivation",
+  "method": "Nuclear volume (R0=1.2 fm) \u00d7 (gamma-1) \u00d7 (w_sat \u00d7 A_swing)",
+  "electromagnetic_MeV": -0.8561025846676305,
+  "qcd_geometric_MeV": 1.7882263365051936,
+  "net_prediction_MeV": 0.9321237518375631,
+  "measured_MeV": 1.2933323600000222,
+  "residual_MeV": -0.36120860816245903,
+  "inputs": {
+    "R_mu": 0.841,
+    "R_e": 0.877,
+    "R0": 1.2,
+    "gamma": 1.133994094021072,
+    "A_swing": 0.11816119213278886,
+    "w_sat_MeV_fm3": 15.603772822499431
+  },
+  "note": "All quantities are taken from previously frozen geometric elements (radii pair, nuclear R0 already used for binding, w_sat, A_swing). No coefficient was adjusted to the mass difference. Residual is recorded transparently."
+}

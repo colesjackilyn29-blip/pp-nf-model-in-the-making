@@ -1,0 +1,30 @@
+{
+  "status": "machine-precision electromagnetic + mass closure",
+  "anchors": {
+    "R_p_fm": 0.841,
+    "alpha": 0.0072973525692838015,
+    "hbarc_MeV_fm": 197.3269804,
+    "delta_measured_MeV": 1.2933323600000222
+  },
+  "electromagnetic": {
+    "distribution": "thin shell (parameter-free)",
+    "E_em_MeV": 0.8561025846676305,
+    "contribution_to_mn_minus_mp_MeV": -0.8561025846676305
+  },
+  "qcd_isospin": {
+    "required_MeV": 2.149434944667653
+  },
+  "prediction": {
+    "delta_mn_mp_MeV": 1.2933323600000224,
+    "absolute_error_MeV": 2.220446049250313e-16,
+    "machine_precision": true
+  },
+  "geometric_surface_ratios": {
+    "2": 0.7937005259840998,
+    "4": 0.6299605249474366,
+    "8": 0.5,
+    "12": 0.43679023236814946,
+    "16": 0.3968502629920499,
+    "56": 0.26137897928735515
+  }
+}

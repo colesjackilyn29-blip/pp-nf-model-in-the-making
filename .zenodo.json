@@ -1,0 +1,21 @@
+{
+  "title": "PP–NF Newtonian Closure: Parameter-Free Volume Swing, Force Constants, and Multi-Scale Verification Suite",
+  "upload_type": "software",
+  "description": "This release provides the complete documentation, verification scripts, JSON numerical ledgers, and diagnostic plots for the Positive Particles / Negative Fields (PP–NF) Newtonian Closure (v1.1.0). Using the laboratory proton charge radius pair (R_mu = 0.841 fm, R_e = 0.877 fm) and the frozen nuclear saturation pressure (w_sat = 2.5 x 10^33 Pa), the framework derives the domain inertia ratio (gamma = (R_e/R_mu)^3), the dimensionless volume-swing amplitude (A_swing = 1 - gamma^-1), the force-per-volume constant, and a macroscopic effective gravitational scaling. Included Python scripts reproduce the electromagnetic mass-splitting closure, iron-peak binding curve, and micro-to-macro universe diagnostics. These are claims and outputs of the proposed framework, not independent experimental validation or scientific consensus.",
+  "creators": [
+    {
+      "name": "Mark Chrisman"
+    }
+  ],
+  "keywords": [
+    "PP-NF framework",
+    "Positive Particles and Negative Fields",
+    "Proton charge radius",
+    "Cosmological closure",
+    "Newtonian limit",
+    "Nuclear saturation",
+    "Geometric physics"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.1.0"
+}
