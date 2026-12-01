@@ -16,6 +16,10 @@ The scripts require Python 3, NumPy, and Matplotlib. They write JSON ledgers and
 
 Zenodo deposit fields for version 1.1.0 are recorded in [`.zenodo.json`](.zenodo.json). The version-specific DOI is intentionally omitted until Zenodo mints one. Citation details are in [`CITATION.cff`](CITATION.cff).
 
+## Extended evolution example
+
+The separate [2-D particle-field toy simulation](examples/README.md) supports longer configurable runs and can be launched manually through **Actions → Extended universe toy simulation**. It is an exploratory model, not a validated cosmology, and is kept outside the v1.1.0 Zenodo package.
+
 ## Retrieve the existing Zenodo file set
 
 The earlier Zenodo record is public and lists 23 files. To download them into `data/zenodo/24050201/`, run:
