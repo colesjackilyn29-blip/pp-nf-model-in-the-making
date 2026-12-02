@@ -83,8 +83,8 @@ In the legacy package, \(\rho_{\mathrm{NF}}=3.037\times10^{17}\,\mathrm{kg\,m^{-
 
 ### Open closures required before Stage 2
 
-1. **PP EOS:** specify a function \(V_i=f(P_{\mathrm{ext}},\dot P_{\mathrm{ext}})") with reference volume, bulk modulus, compression range, and units.
-2. **NF evolution law:** specify \(w(x,t)", constitutive stress, field momentum density, \(c_{\mathrm{NF}}\), and saturation behavior.
+1. **PP EOS:** specify a function \(V_i=f(P_{\mathrm{ext}},\dot P_{\mathrm{ext}})\) with reference volume, bulk modulus, compression range, and units.
+2. **NF evolution law:** specify \(w(x,t)\), constitutive stress, field momentum density, \(c_{\mathrm{NF}}\), and saturation behavior.
 3. **Node/mimicry rules:** define persistence and scattering criteria for localized NF modes.
 4. **Gap mechanics:** specify the interstitial gap traction and fusion threshold \(P_{\mathrm{fusion}}\) in terms of local stresses.
 
@@ -109,7 +109,7 @@ A balanced condition in one ledger does not imply balance in another.
 
 - Volumetric inertia ratio:
 
-  $$\gamma=(R_e/R_mu)^3=(0.877/0.841)^3\approx1.134$$
+  $$\gamma=(R_e/R_{\mu})^3=(0.877/0.841)^3\approx1.134$$
 
 - Amplitude contrast:
 
@@ -142,7 +142,7 @@ Successor engines must use independent predictions and held-out evaluated data f
 
 A continuum bridge is downstream of the core ontology. Its parameters cannot be inferred post hoc. Before invoking KPZ universality, derive the mapping from fine-grained PP/NF dynamics and compare converged exponents statistically.
 
-The proposed \(1+1\mathrm D\) KPZ targets are:
+The proposed \(1+1\mathrm{D}\) KPZ targets are:
 
 - roughness exponent \(\alpha=1/2\)
 - growth exponent \(\beta=1/3\)
